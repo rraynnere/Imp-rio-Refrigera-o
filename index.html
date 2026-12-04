@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Império Refrigeração | Assistência técnica e serviços de refrigeração</title>
+  <meta name="description" content="Império Refrigeração: instalação, manutenção, higienização e assistência técnica em ar-condicionado e refrigeração. Solicite seu orçamento online.">
+  <meta name="theme-color" content="#0b2147">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Império Refrigeração | Assistência técnica em refrigeração">
+  <meta property="og:description" content="Instalação, manutenção e assistência técnica em ar-condicionado e refrigeração. Solicite seu orçamento.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="hero.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Biblioteca de ícones (SVG) reutilizada em toda a página -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></symbol>
+    <symbol id="i-ac" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="10" rx="2"/><path d="M6 10h12"/><path d="M7 18v1.5M12 17.5V21M17 18v1.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  </svg>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="Império Refrigeração — página inicial">
+        <span class="brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-snow"/></svg></span>
+        <span class="brand__text">Império <span>Refrigeração</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="menu-principal" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio">Início</a></li>
+          <li><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li><a class="nav__link" href="#sobre">Sobre nós</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#orcamento">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Assistência técnica em refrigeração</p>
+          <h1>Conforto e refrigeração com qualidade e confiança.</h1>
+          <p class="hero__lead">Soluções em assistência técnica, manutenção e serviços de refrigeração para cuidar do que é essencial no seu dia a dia.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#orcamento">Solicitar orçamento</a>
+            <a class="btn btn--ghost btn--lg" href="#servicos">Conhecer nossos serviços</a>
+          </div>
+          <ul class="hero__tags" aria-label="Principais serviços">
+            <li>Instalação</li>
+            <li>Manutenção</li>
+            <li>Higienização</li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <img src="hero.svg" width="1200" height="1400" alt="Ilustração de um aparelho de ar-condicionado split refrigerando o ambiente" fetchpriority="high">
+          <div class="hero__card">
+            <span class="hero__card-icon" aria-hidden="true"><svg class="icon"><use href="#i-chat"/></svg></span>
+            <p><strong>Orçamento online</strong>Envie sua solicitação em poucos minutos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="section" id="servicos" aria-labelledby="titulo-servicos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Serviços</p>
+          <h2 id="titulo-servicos">O que fazemos por você</h2>
+          <p>Do primeiro diagnóstico à manutenção periódica, cuidamos dos seus equipamentos de refrigeração.</p>
+        </header>
+
+        <ul class="cards">
+          <li class="card reveal">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-ac"/></svg></span>
+            <h3>Instalação de ar-condicionado</h3>
+            <p>Instalação cuidadosa do equipamento, respeitando as características do ambiente.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <h3>Manutenção preventiva</h3>
+            <p>Revisões periódicas para manter o bom funcionamento e evitar paradas inesperadas.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-wrench"/></svg></span>
+            <h3>Manutenção corretiva</h3>
+            <p>Reparo de falhas e substituição de componentes para o equipamento voltar a operar.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-drop"/></svg></span>
+            <h3>Higienização de equipamentos</h3>
+            <p>Limpeza interna e externa que contribui para um ar mais limpo no ambiente.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-snow"/></svg></span>
+            <h3>Assistência técnica em refrigeração</h3>
+            <p>Atendimento para geladeiras, freezers, câmaras frias e outros equipamentos.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-activity"/></svg></span>
+            <h3>Diagnóstico de problemas</h3>
+            <p>Avaliação técnica para identificar a causa do defeito e indicar a solução adequada.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="section section--tint" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container about">
+        <div class="about__media reveal">
+          <img src="sobre.svg" width="1200" height="1000" loading="lazy" decoding="async" alt="Ilustração de manômetros usados na manutenção de sistemas de refrigeração">
+        </div>
+        <div class="about__content reveal">
+          <p class="eyebrow">Sobre nós</p>
+          <h2 id="titulo-sobre">Conheça a Império Refrigeração.</h2>
+          <p>A Império Refrigeração é uma empresa especializada em assistência técnica e serviços de refrigeração. Trabalhamos para que residências e estabelecimentos tenham equipamentos funcionando da maneira correta.</p>
+          <p>Acreditamos em um atendimento responsável, em soluções eficientes e no cuidado com cada equipamento que nos é confiado. Por isso, ouvimos a necessidade de cada cliente antes de indicar o serviço.</p>
+          <ul class="checklist">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Atendimento responsável e transparente</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Soluções eficientes para cada situação</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Cuidado com os equipamentos dos clientes</li>
+          </ul>
+          <a class="btn btn--primary" href="#orcamento">Solicitar orçamento</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DIFERENCIAIS ===================== -->
+    <section class="section" id="diferenciais" aria-labelledby="titulo-diferenciais">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Diferenciais</p>
+          <h2 id="titulo-diferenciais">Por que escolher a Império</h2>
+        </header>
+
+        <ul class="features">
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-user"/></svg></span>
+            <h3>Atendimento personalizado</h3>
+            <p>Cada solicitação é avaliada de forma individual.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+            <h3>Compromisso com a qualidade</h3>
+            <p>Atenção aos detalhes em cada etapa do serviço.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>
+            <h3>Agilidade na solicitação</h3>
+            <p>Peça seu atendimento pelo site ou pelo WhatsApp.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
+            <h3>Cuidado e responsabilidade</h3>
+            <p>Respeito ao seu espaço e ao seu equipamento.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-target"/></svg></span>
+            <h3>Soluções adequadas</h3>
+            <p>Indicamos o serviço conforme a sua necessidade.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CHAMADA PARA ORÇAMENTO ===================== -->
+    <section class="cta" aria-labelledby="titulo-cta">
+      <div class="container">
+        <div class="cta__box reveal">
+          <div>
+            <h2 id="titulo-cta">Precisa de assistência técnica?</h2>
+            <p>Entre em contato com nossa equipe e solicite um orçamento para seu serviço.</p>
+          </div>
+          <a class="btn btn--light btn--lg" href="#orcamento">Solicitar orçamento agora <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FORMULÁRIO DE ORÇAMENTO ===================== -->
+    <section class="section" id="orcamento" aria-labelledby="titulo-orcamento">
+      <div class="container quote">
+        <div class="quote__intro reveal">
+          <p class="eyebrow">Orçamento</p>
+          <h2 id="titulo-orcamento">Solicite seu orçamento</h2>
+          <p>Conte o que está acontecendo com o seu equipamento. Quanto mais detalhes, melhor conseguimos entender a sua necessidade.</p>
+          <ol class="steps">
+            <li><span>1</span>Preencha o formulário com seus dados.</li>
+            <li><span>2</span>Descreva o equipamento e o serviço desejado.</li>
+            <li><span>3</span>Nossa equipe analisa a sua solicitação.</li>
+          </ol>
+        </div>
+
+        <form class="form reveal" id="form-orcamento" novalidate aria-label="Formulário de solicitação de orçamento">
+          <p class="form__hint">Campos com <span aria-hidden="true">*</span> são obrigatórios.</p>
+          <div class="form__grid">
+            <div class="field field--full">
+              <label for="orc-nome">Nome completo <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="orc-nome" name="nome" autocomplete="name" maxlength="120" required aria-describedby="orc-nome-erro">
+              <p class="field__error" id="orc-nome-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="orc-telefone">Telefone/WhatsApp <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="orc-telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" maxlength="15" required data-mask="telefone" aria-describedby="orc-telefone-erro">
+              <p class="field__error" id="orc-telefone-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="orc-email">E-mail <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="orc-email" name="email" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com" maxlength="160" required aria-describedby="orc-email-erro">
+              <p class="field__error" id="orc-email-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="orc-equipamento">Tipo de equipamento <span class="req" aria-hidden="true">*</span></label>
+              <select id="orc-equipamento" name="equipamento" required aria-describedby="orc-equipamento-erro">
+                <option value="">Selecione</option>
+                <option>Ar-condicionado</option>
+                <option>Geladeira</option>
+                <option>Freezer</option>
+                <option>Câmara fria</option>
+                <option>Outro</option>
+              </select>
+              <p class="field__error" id="orc-equipamento-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="orc-servico">Serviço desejado <span class="req" aria-hidden="true">*</span></label>
+              <select id="orc-servico" name="servico" required aria-describedby="orc-servico-erro">
+                <option value="">Selecione</option>
+                <option>Instalação de ar-condicionado</option>
+                <option>Manutenção preventiva</option>
+                <option>Manutenção corretiva</option>
+                <option>Higienização de equipamentos</option>
+                <option>Assistência técnica em refrigeração</option>
+                <option>Diagnóstico de problemas</option>
+                <option>Outro</option>
+              </select>
+              <p class="field__error" id="orc-servico-erro" aria-live="polite"></p>
+            </div>
+            <div class="field field--full">
+              <label for="orc-cidade">Cidade <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="orc-cidade" name="cidade" autocomplete="address-level2" maxlength="80" required aria-describedby="orc-cidade-erro">
+              <p class="field__error" id="orc-cidade-erro" aria-live="polite"></p>
+            </div>
+            <div class="field field--full">
+              <label for="orc-descricao">Descrição do problema ou serviço <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="orc-descricao" name="descricao" rows="5" maxlength="2000" required aria-describedby="orc-descricao-erro"></textarea>
+              <p class="field__error" id="orc-descricao-erro" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <!-- Campo-isca contra robôs: fica invisível e deve permanecer vazio -->
+          <div class="hp" aria-hidden="true">
+            <label for="orc-site">Não preencha este campo</label>
+            <input type="text" id="orc-site" name="site" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form__status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+          <button class="btn btn--primary btn--lg btn--block" type="submit">
+            <span class="btn__spinner" aria-hidden="true"></span>
+            <span class="btn__label">Enviar solicitação</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="section section--tint" id="contato" aria-labelledby="titulo-contato">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <p class="eyebrow">Contato</p>
+          <h2 id="titulo-contato">Fale com a nossa equipe</h2>
+          <p>Escolha o canal que preferir ou envie uma mensagem pelo formulário.</p>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <div><h3>Telefone</h3><a data-config-href="telefone" data-config="telefone" href="tel:+5581999150151">(81) 99915-0151</a></div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-chat"/></svg></span>
+              <div><h3>WhatsApp</h3><a data-config-href="whatsapp" data-config="whatsapp" href="https://wa.me/5581999150151" target="_blank" rel="noopener noreferrer">(81) 99915-0151</a></div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <div><h3>E-mail</h3><a data-config-href="email" data-config="email" href="mailto:raynnere13iape@outlook.com">raynnere13iape@outlook.com</a></div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <div><h3>Região de atendimento</h3><p data-config="endereco">Capoeiruçu, Bahia</p></div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>
+              <div><h3>Horário de funcionamento</h3><p data-config="horario">Segunda a sábado, das 8h às 18h</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="form-contato" novalidate aria-label="Formulário de contato">
+          <div class="form__grid">
+            <div class="field field--full">
+              <label for="ctt-nome">Nome <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="ctt-nome" name="nome" autocomplete="name" maxlength="120" required aria-describedby="ctt-nome-erro">
+              <p class="field__error" id="ctt-nome-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ctt-email">E-mail <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="ctt-email" name="email" autocomplete="email" inputmode="email" maxlength="160" required aria-describedby="ctt-email-erro">
+              <p class="field__error" id="ctt-email-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ctt-telefone">Telefone <span class="opt">(opcional)</span></label>
+              <input type="tel" id="ctt-telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" maxlength="15" data-mask="telefone" aria-describedby="ctt-telefone-erro">
+              <p class="field__error" id="ctt-telefone-erro" aria-live="polite"></p>
+            </div>
+            <div class="field field--full">
+              <label for="ctt-assunto">Assunto <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="ctt-assunto" name="assunto" maxlength="120" required aria-describedby="ctt-assunto-erro">
+              <p class="field__error" id="ctt-assunto-erro" aria-live="polite"></p>
+            </div>
+            <div class="field field--full">
+              <label for="ctt-mensagem">Mensagem <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="ctt-mensagem" name="mensagem" rows="5" maxlength="2000" required aria-describedby="ctt-mensagem-erro"></textarea>
+              <p class="field__error" id="ctt-mensagem-erro" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="ctt-site">Não preencha este campo</label>
+            <input type="text" id="ctt-site" name="site" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form__status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+          <button class="btn btn--primary btn--lg btn--block" type="submit">
+            <span class="btn__spinner" aria-hidden="true"></span>
+            <span class="btn__label">Enviar mensagem</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__about">
+        <a class="brand brand--light" href="#inicio" aria-label="Império Refrigeração — voltar ao início">
+          <span class="brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-snow"/></svg></span>
+          <span class="brand__text">Império <span>Refrigeração</span></span>
+        </a>
+        <p>Assistência técnica, manutenção e serviços de refrigeração com atendimento responsável.</p>
+      </div>
+
+      <nav aria-label="Links do rodapé">
+        <h2 class="footer__title">Navegação</h2>
+        <ul class="footer__links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#orcamento">Orçamento</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer__title">Contato</h2>
+        <ul class="footer__links">
+          <li><a data-config-href="telefone" data-config="telefone" href="tel:+5581999150151">(81) 99915-0151</a></li>
+          <li><a data-config-href="email" data-config="email" href="mailto:raynnere13iape@outlook.com">raynnere13iape@outlook.com</a></li>
+          <li data-config="endereco">Capoeiruçu, Bahia</li>
+          <li data-config="horario">Segunda a sábado, das 8h às 18h</li>
+        </ul>
+        <a class="btn btn--whats" data-config-href="whatsapp" href="https://wa.me/5581999150151" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="ano-atual">2026</span> Império Refrigeração. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp (número definido em js/site-config.js) -->
+  <a class="whats-float" data-config-href="whatsapp" href="https://wa.me/5581999150151" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15.02L2 22l5.13-1.5A9.93 9.93 0 1 0 12.04 2Zm0 1.8a8.12 8.12 0 0 1 6.9 12.42 8.13 8.13 0 0 1-11.07 2.6l-.3-.18-3.02.88.9-2.93-.2-.31A8.12 8.12 0 0 1 12.04 3.8Zm-3.2 3.9c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.23.9 2.42 1.02 2.59.13.17 1.75 2.78 4.3 3.79 2.13.84 2.56.67 3.02.63.46-.04 1.49-.61 1.7-1.2.2-.58.2-1.08.14-1.19-.06-.1-.23-.17-.48-.29-.25-.13-1.49-.74-1.72-.82-.23-.08-.4-.13-.56.13-.17.25-.65.82-.8.98-.14.17-.29.19-.54.07-.25-.13-1.06-.4-2.02-1.25a7.6 7.6 0 0 1-1.4-1.74c-.14-.25-.01-.39.11-.51.11-.11.25-.3.38-.44.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.44-.07-.12-.56-1.36-.77-1.86-.2-.49-.41-.42-.56-.43h-.5Z"/></svg>
+  </a>
+
+  <script src="animacoes.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

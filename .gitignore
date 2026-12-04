@@ -1,0 +1,25 @@
+# Arquivos gerados pelo Firebase CLI
+.firebase/
+.firebaserc.local
+firebase-debug.log
+firebase-debug.*.log
+firestore-debug.log
+ui-debug.log
+
+# Credenciais administrativas — NUNCA envie ao GitHub
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+*.pem
+*.key
+.env
+.env.*
+
+# Dependências e arquivos do sistema
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Configuração local do app Web Firebase (gerada a partir do arquivo de exemplo)
+/firebase-config.js

@@ -1,0 +1,73 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Funções auxiliares ----------
+    function textoEntre(valor, minimo, maximo) {
+      return valor is string && valor.size() >= minimo && valor.size() <= maximo;
+    }
+
+    function emailValido(valor) {
+      return valor is string
+        && valor.size() <= 160
+        && valor.matches('^[^@ ]+@[^@ ]+[.][^@ ]+$');
+    }
+
+    // A data precisa ser exatamente o horário do servidor (serverTimestamp()).
+    function dataDoServidor(valor) {
+      return valor is timestamp && valor == request.time;
+    }
+
+    function orcamentoValido(d) {
+      return d.keys().hasOnly(['nome', 'telefone', 'email', 'equipamento', 'servico', 'cidade', 'descricao', 'dataCriacao'])
+        && d.keys().hasAll(['nome', 'telefone', 'email', 'equipamento', 'servico', 'cidade', 'descricao', 'dataCriacao'])
+        && textoEntre(d.nome, 3, 120)
+        && textoEntre(d.telefone, 10, 20)
+        && emailValido(d.email)
+        && d.equipamento in ['Ar-condicionado', 'Geladeira', 'Freezer', 'Câmara fria', 'Outro']
+        && d.servico in [
+             'Instalação de ar-condicionado',
+             'Manutenção preventiva',
+             'Manutenção corretiva',
+             'Higienização de equipamentos',
+             'Assistência técnica em refrigeração',
+             'Diagnóstico de problemas',
+             'Outro'
+           ]
+        && textoEntre(d.cidade, 2, 80)
+        && textoEntre(d.descricao, 10, 2000)
+        && dataDoServidor(d.dataCriacao);
+    }
+
+    function contatoValido(d) {
+      return d.keys().hasOnly(['nome', 'email', 'telefone', 'assunto', 'mensagem', 'dataCriacao'])
+        && d.keys().hasAll(['nome', 'email', 'telefone', 'assunto', 'mensagem', 'dataCriacao'])
+        && textoEntre(d.nome, 3, 120)
+        && emailValido(d.email)
+        && textoEntre(d.telefone, 0, 20)
+        && textoEntre(d.assunto, 3, 120)
+        && textoEntre(d.mensagem, 10, 2000)
+        && dataDoServidor(d.dataCriacao);
+    }
+
+    // ---------- Solicitações de orçamento ----------
+    // Visitantes podem apenas CRIAR documentos válidos.
+    // Ler, listar, alterar e excluir só é possível pelo Firebase Console.
+    match /solicitacoes_orcamento/{id} {
+      allow create: if orcamentoValido(request.resource.data);
+      allow read, update, delete: if false;
+    }
+
+    // ---------- Mensagens de contato ----------
+    match /mensagens_contato/{id} {
+      allow create: if contatoValido(request.resource.data);
+      allow read, update, delete: if false;
+    }
+
+    // Qualquer outra coleção fica totalmente bloqueada.
+    match /{caminho=**} {
+      allow read, write: if false;
+    }
+  }
+}
